@@ -1,0 +1,11 @@
+*-backups
+*.kicad_prl
+~*
+fp-info-cache
+*.bak
+*.csv
+*.pdf
+!fancy_laptop_switch.pdf
+*.rpt
+*.zip
+drc-results.json

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "fancy_laptop_switch") (type "KiCad") (uri "${KIPRJMOD}/fancy_laptop_switch.pretty") (options "") (descr ""))
+)
